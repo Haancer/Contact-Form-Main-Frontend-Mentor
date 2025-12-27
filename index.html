@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="index.css">
+  <script src="script.js" defer></script>
+  
+  <title>Frontend Mentor | Contact form</title>
+</head>
+<body>
+ 
+  <div class="Container">
+
+  <div class="toast hidden">
+    <div>
+      <img src="./assets/images/icon-success-check.svg" alt="">
+      <span>Message sent!</span>
+    </div>
+    <p>Thanks for completing the form. We'll be in touch soon!</p>
+  </div>
+
+    <form class="form-container">
+      <h2>Contact Us</h2>
+
+      <div class="name-field">
+        <div class="first-name">
+          <label for="fname">First Name <span class="asteriks">*</span></label>
+          <input type="text" id="fname" name="first_name" required>
+          <span class="error">This field is required</span>
+        </div>
+        <div class="last-name">
+          <label for="lname">Last Name <span class="asteriks">*</span></label>
+          <input type="text" id="lname" name="last_name" required>
+          <span class="error">This field is required</span>
+        </div>
+      </div>
+
+      <div class="email-field">
+        <label for="email">Email Address<span class="asteriks">*</span></label>
+        <input type="email" name="email" id="email" required>
+        <span class="error">This field is required</span>
+      </div>
+
+      <div class="query-type">
+        <p>Query  Type <span class="asteriks">*</span></p>
+        <div class="query-type-radio-btns">
+          <div class="gen-enq">
+            <input type="radio" name="query" required>
+            <label for="">General Enquiry</label>
+          </div>
+          <div class="support-req">
+            <input type="radio" name="query">
+            <label for="">Support Request</label>
+          </div>
+        </div>
+        <span class="error">Please select a query type</span>
+      </div>
+
+      <div class="msg-section">
+        <label for="Message">Message <span class="asteriks">*</span></label>
+        <textarea name="Message" id="Message" required></textarea>
+        <span class="error">This field is required</span>
+      </div>
+
+      <div class="consent">
+        <input type="checkbox" name="" id="consent">
+        <label for="consent">I consent to being contacted by the team <span class="asteriks">*</span><br><span class="error">To submit this form please consent to being contacted.</span></label>
+      </div>
+      <button class="submit-btn">Submit</button>
+
+    </form>
+  </div>
+</body>
+</html>
